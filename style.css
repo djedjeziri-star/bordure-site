@@ -62,6 +62,13 @@ nav a:hover { color: var(--texte); }
 .bientot { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border-radius: 14px;
   background: var(--asphalte); color: var(--neige); font-weight: 600; }
 @media (prefers-color-scheme: dark) { .bientot { background: var(--neige); color: var(--asphalte); } }
+.appel { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.bouton { display: inline-flex; align-items: center; padding: 14px 20px; border-radius: 14px;
+  background: var(--vert); color: #ffffff; font-weight: 600; text-decoration: none; }
+.bouton:hover, .bouton:focus-visible { background: #166534; }
+.appel .bientot { background: transparent; color: var(--secondaire); padding: 14px 4px; font-weight: 500; }
+@media (prefers-color-scheme: dark) { .appel .bientot { background: transparent; color: var(--secondaire); } }
+.note { color: var(--secondaire); font-size: 15px; max-width: 560px; margin: 14px 0 0; }
 
 /* Démonstration du verdict */
 .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 8px 0 56px; }
