@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — Bordure</title>
+  <meta name="description" content="Ce que Bordure recueille, pourquoi, combien de temps, et comment exercer tes droits (Loi 25).">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="cadre">
+      <a class="marque" href="index.html"><img src="icone-192.png" alt="" width="36" height="36">Bordure</a>
+      <nav><a href="index.html">Accueil</a></nav>
+    </div>
+  </header>
+
+  <main class="cadre etroit document">
+    <h1>Politique de confidentialité</h1>
+    <p class="date">Version 1 du 26 novembre 2026</p>
+
+    <p class="resume">Bordure garde le moins possible sur toi : ta position sert une seule fois, puis elle est oubliée,
+      et presque tout reste sur ton téléphone.</p>
+
+    <h2 id="qui">Qui sommes-nous</h2>
+    <p>Bordure est une application qui t'avertit avant une contravention ou un remorquage quand tu te gares dans le
+      Grand Montréal (Plateau-Mont-Royal et Ville-Marie pour l'instant). Elle est exploitée par
+      Djedje Boris Jonathan Zirignon, entreprise individuelle enregistrée au Québec (NEQ 2281581910).</p>
+    <p><strong>Responsable de la protection des renseignements personnels :</strong> Djedje Boris Jonathan Zirignon.
+      Pour toute question, demande d'accès ou plainte : <a href="mailto:confidentialite@bordure.ca">confidentialite@bordure.ca</a>.</p>
+
+    <h2 id="recueil">Ce que le serveur reçoit, pourquoi, et combien de temps</h2>
+    <p>Le serveur ne garde jamais ta position GPS ni ton adresse IP en clair. Tout ce qu'il conserve sur le disque est chiffré.</p>
+    <div class="tableau">
+      <table>
+        <thead><tr><th>Renseignement</th><th>Quand</th><th>Pourquoi</th><th>Combien de temps</th></tr></thead>
+        <tbody>
+          <tr><td>Ta position GPS</td><td>Quand tu touches « Je me suis garé ici », une seule lecture</td>
+            <td>Trouver ton côté de rue et ses règles</td><td>Oubliée aussitôt : seul le côté de rue est gardé</td></tr>
+          <tr><td>Le côté de rue où tu es garé et l'identifiant des notifications du téléphone</td><td>Pendant un stationnement</td>
+            <td>T'avertir d'un chargement de neige ou d'un panneau temporaire</td><td>Effacés 72 heures après au plus tard, ou dès que tu pars</td></tr>
+          <tr><td>Ton numéro de téléphone (si tu choisis les SMS)</td><td>Quand tu l'ajoutes</td>
+            <td>T'envoyer un SMS si la notification n'est pas ouverte à temps</td>
+            <td>Chiffré. Le numéro vérifié reste valide 30 jours, pour ne pas te redemander un code à chaque stationnement ; le code de vérification dure 10 minutes</td></tr>
+          <tr><td>Le numéro de la zone affichée sur la carte (environ 400 m de côté), et l'heure choisie</td><td>Quand tu regardes la carte</td>
+            <td>Colorer les rues de cette zone</td><td>Pas conservé. Ta position n'est jamais envoyée : le bouton « Autour de moi » la lit sur le téléphone seulement</td></tr>
+          <tr><td>Le texte des panneaux lus par ton téléphone (scan)</td><td>Quand tu scannes un poteau</td>
+            <td>Comprendre les règles affichées</td><td>Pas conservé par Bordure. La photo, elle, ne quitte jamais ton téléphone</td></tr>
+          <tr><td>Un panneau temporaire que tu signales</td><td>Quand tu fais un signalement</td>
+            <td>Prévenir les autres usagers</td><td>Le panneau : 7 jours après sa fin. Le lien avec toi (empreinte chiffrée) : oublié dès que le signalement se termine</td></tr>
+          <tr><td>Une empreinte de ton adresse IP</td><td>À chaque demande</td>
+            <td>Limiter les abus et le coût du scan (20 scans par jour)</td><td>En mémoire pour les limites ; 2 jours au plus pour le compteur de scans</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Une « empreinte » est une transformation à sens unique (HMAC avec une clé secrète) : elle permet de reconnaître la
+      même valeur sans pouvoir la retrouver.</p>
+    <p><strong>Consentement.</strong> Chaque usage (position, notifications, SMS) est demandé séparément au premier
+      lancement, en termes simples, et peut être retiré à tout moment.</p>
+
+    <h2 id="telephone">Ce qui reste sur ton téléphone seulement</h2>
+    <ul>
+      <li><strong>Journal de preuves</strong> : tes stationnements, les règles affichées, les alertes reçues et les verdicts
+        signés par le serveur. Gardé 24 mois, puis effacé.</li>
+      <li><strong>Photos des panneaux</strong> prises avec le scan : lues sur le téléphone ; seul le texte reconnu est envoyé.</li>
+      <li><strong>Ton profil</strong> : vignettes de stationnement résidentiel (SRRR) et vignette pour personne handicapée,
+        si tu les indiques. Ils accompagnent chaque demande de verdict, sans être conservés par le serveur.</li>
+      <li><strong>Tes choix de consentement</strong> et ta langue.</li>
+    </ul>
+    <p>Le dossier PDF de preuve est fabriqué par le serveur à ta demande et te revient aussitôt ; il n'est pas conservé sur le serveur.</p>
+
+    <h2 id="fournisseurs">Nos fournisseurs et où sont tes renseignements</h2>
+    <p>Le serveur de Bordure est hébergé au Canada, à Toronto, donc hors du Québec. Comme la loi l'exige, une évaluation
+      des facteurs relatifs à la vie privée a été faite avant ce choix.</p>
+    <div class="tableau">
+      <table>
+        <thead><tr><th>Fournisseur</th><th>Ce qu'il reçoit</th><th>Où</th></tr></thead>
+        <tbody>
+          <tr><td>Fly.io (hébergement du serveur)</td><td>Les renseignements du tableau ci-dessus, chiffrés sur le disque</td><td>Toronto, Canada (entreprise américaine)</td></tr>
+          <tr><td>Anthropic (lecture des panneaux par Claude)</td><td>Le texte des panneaux scannés, sans photo, sans position, sans identifiant</td><td>États-Unis</td></tr>
+          <tr><td>Apple et Google (notifications)</td><td>L'identifiant de notification et le texte de l'alerte</td><td>Selon leurs propres politiques</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ces fournisseurs ne peuvent utiliser tes renseignements que pour rendre le service à Bordure. Une entreprise
+      américaine peut être soumise à des demandes légales de son pays ; c'est pourquoi le serveur ne garde que le strict
+      minimum, chiffré. Si un service de SMS est ajouté, il sera nommé ici avant son activation.</p>
+
+    <h2 id="securite">Sécurité</h2>
+    <ul>
+      <li>Toutes les communications passent par une connexion chiffrée (HTTPS).</li>
+      <li>Sur le serveur, les renseignements sont chiffrés ; les numéros et adresses IP ne sont gardés que sous forme d'empreinte quand c'est possible.</li>
+      <li>Le journal technique du serveur n'écrit ni adresse IP, ni position, ni numéro de téléphone.</li>
+      <li>Les clés de chiffrement sont gardées hors du code, dans le coffre de secrets de l'hébergeur.</li>
+      <li>Le serveur fonctionne avec des droits réduits et limite le nombre de demandes par usager.</li>
+    </ul>
+    <p>En cas d'incident de confidentialité présentant un risque de préjudice sérieux, Bordure avise la Commission d'accès
+      à l'information et les personnes touchées, et tient un registre des incidents.</p>
+
+    <h2 id="droits">Tes droits</h2>
+    <p>Tu peux exercer tes droits directement dans l'application (écran Autres → Confidentialité) ou en écrivant au
+      responsable. Réponse dans un délai de 30 jours, sans frais.</p>
+    <div class="tableau">
+      <table>
+        <thead><tr><th>Ton droit</th><th>Comment</th></tr></thead>
+        <tbody>
+          <tr><td>Savoir ce que le serveur détient sur toi</td><td>Bouton « Exporter mes données » : un fichier lisible, tout de suite</td></tr>
+          <tr><td>Recevoir tes renseignements dans un format courant (portabilité)</td><td>Le même export, en format structuré (JSON)</td></tr>
+          <tr><td>Faire effacer tes renseignements</td><td>Bouton « Supprimer mon compte » : effacés sur le serveur, puis sur le téléphone</td></tr>
+          <tr><td>Faire corriger un renseignement</td><td>En le modifiant dans l'application, ou par courriel</td></tr>
+          <tr><td>Retirer un consentement</td><td>Dans les réglages de l'application ou du téléphone, à tout moment</td></tr>
+          <tr><td>Porter plainte</td><td>D'abord auprès du responsable ; ensuite, si tu n'es pas satisfait, auprès de la
+            <a href="https://www.cai.gouv.qc.ca">Commission d'accès à l'information du Québec</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="jamais">Ce que Bordure ne fait jamais</h2>
+    <ul>
+      <li>Suivre ta position en continu ou en arrière-plan.</li>
+      <li>Vendre, louer ou échanger tes renseignements.</li>
+      <li>Afficher de la publicité ou utiliser des traceurs publicitaires. Ce site n'en utilise pas non plus.</li>
+      <li>Décider à ta place avec un modèle d'intelligence artificielle : Claude lit le texte des panneaux, mais le verdict vient d'un moteur de règles vérifiable.</li>
+      <li>Envoyer tes renseignements à la police, à la Ville ou à un assureur, sauf obligation légale.</li>
+    </ul>
+    <p>Bordure ne s'adresse pas aux personnes de moins de 14 ans.</p>
+
+    <h2 id="modifications">Modifications et nous joindre</h2>
+    <p>Si cette politique change de façon importante, l'application te prévient avant que le changement s'applique. La
+      date en haut indique la dernière version.</p>
+    <p>Questions, demandes ou plaintes : <a href="mailto:confidentialite@bordure.ca">confidentialite@bordure.ca</a>.</p>
+  </main>
+
+  <footer>
+    <div class="cadre">
+      <p>Bordure · exploitée par Djedje Boris Jonathan Zirignon, entreprise individuelle (Québec)</p>
+      <p>Données de signalisation : Ville de Montréal, licence CC BY 4.0.</p>
+      <p><a href="index.html">Accueil</a></p>
+    </div>
+  </footer>
+</body>
+</html>
